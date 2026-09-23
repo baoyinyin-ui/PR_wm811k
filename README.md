@@ -1,6 +1,6 @@
-# CNN-AUG: Latent-Space Data Augmentation for Wafer Map Defect Classification
+# CNN-AUG
 
-This repository provides research code for **class-imbalance-aware wafer map defect classification** using latent-space data augmentation. The implementation includes exploratory data analysis, conventional machine-learning baselines, a convolutional autoencoder (CAE)-based latent-space augmentation pipeline, CNN classification, and evaluation utilities.
+This repository provides research code for *CNN_AUG. The implementation includes exploratory data analysis, conventional machine-learning baselines, a convolutional autoencoder (CAE)-based latent-space augmentation pipeline, CNN classification, and evaluation utilities.
 
 The code is released to support reproducibility of the experiments described in the manuscript:
 
@@ -8,13 +8,13 @@ The code is released to support reproducibility of the experiments described in 
 
 ---
 
-## Overview
+##概述
 
 Wafer map defect classification is often affected by severe class imbalance, especially for rare but industrially important defect types. This project explores a latent-space augmentation strategy in which wafer maps are first encoded into a compact representation by a convolutional autoencoder, then perturbed in the learned latent space to generate additional training samples for minority classes.
 
 The repository contains two main notebooks:
 
-| File | Description |
+| File |描述|
 |---|---|
 | `predict_base_1.ipynb` | Data exploration, wafer-map preprocessing, handcrafted feature extraction, and traditional machine-learning baselines such as SVM, Logistic Regression, Random Forest, and Voting Classifier. |
 | `predict_base_2.ipynb` | CAE-based latent-space augmentation, CNN classifier training, performance evaluation, confusion matrices, ROC/PR curves, occlusion sensitivity analysis, and ablation-related experiments. |
